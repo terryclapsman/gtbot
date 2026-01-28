@@ -1,0 +1,28 @@
+{
+  "name": "gerstlix",
+  "version": "1.0.0",
+  "main": "src/main.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts"
+  },
+  "dependencies": {
+    "dayjs": "latest",
+    "discord.js": "^14.25.1",
+    "dotenv": "latest",
+    "express": "latest",
+    "express-rate-limit": "^8.2.1",
+    "grammy": "latest",
+    "ioredis": "latest",
+    "mysql2": "^3.16.2",
+    "redis": "^5.10.0",
+    "vk-io": "^4.10.1"
+  },
+  "devDependencies": {
+    "@types/express": "latest",
+    "@types/node": "^25.0.10",
+    "ts-node": "latest",
+    "typescript": "latest"
+  }
+}
